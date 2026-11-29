@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:57+03:00",
+ "updated": "2026-11-29T15:07+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
@@ -24,23 +24,6 @@
    ],
    "cancelled": false,
    "url": "https://www.ikort.com.tr/turnuva-detay/5682"
-  },
-  {
-   "id": "itf-J-J60-TUR-2026-006",
-   "name": "ITF J60 Antalya",
-   "start": "2026-11-23",
-   "end": "2026-11-28",
-   "club": "J60 MTA OPEN II",
-   "city": "ANTALYA",
-   "category": "J60",
-   "surface": "Toprak Zemin",
-   "deadline": "",
-   "ages": [
-    "18"
-   ],
-   "cancelled": false,
-   "url": "https://www.itftennis.com/en/tournament/j60-antalya/tur/2026/j-j60-tur-2026-006/",
-   "source": "itf"
   },
   {
    "id": "5776",
