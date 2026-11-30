@@ -1,174 +1,11 @@
 {
- "updated": "2026-11-29T15:07+03:00",
+ "updated": "2026-11-30T16:55+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
   "https://www.itftennis.com/en/tournament-calendar/world-tennis-tour-juniors-calendar/"
  ],
  "tournaments": [
-  {
-   "id": "5682",
-   "name": "YALOVA T400 30+,35+,40+ VE 45+ MASTERS TURNUVASI",
-   "start": "2026-11-19",
-   "end": "2026-11-29",
-   "club": "YALOVA TENİS SPOR KULÜBÜ",
-   "city": "YALOVA",
-   "category": "T400",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-14",
-   "ages": [
-    "M30",
-    "M35",
-    "M40",
-    "M45"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5682"
-  },
-  {
-   "id": "5776",
-   "name": "12 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "LARA TENİS SPOR KULÜBÜ",
-   "city": "ANTALYA",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "12"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5776"
-  },
-  {
-   "id": "5775",
-   "name": "12 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "İZMİT TENİS KULÜBÜ",
-   "city": "KOCAELİ",
-   "category": "Haftasonu-A",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "12"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5775"
-  },
-  {
-   "id": "5777",
-   "name": "12 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "DALAMAN TENİS SPOR KULÜBÜ",
-   "city": "MUĞLA",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "12"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5777"
-  },
-  {
-   "id": "5778",
-   "name": "12 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "ATA TENİS AKADEMİ SPOR KULÜBÜ",
-   "city": "MERSİN",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "12"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5778"
-  },
-  {
-   "id": "5814",
-   "name": "14 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "ANTUKA TENİS AKADEMİSİ",
-   "city": "İSTANBUL ANADOLU",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "14"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5814"
-  },
-  {
-   "id": "5773",
-   "name": "14 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "BORSOS TENIS SPOR KULÜBÜ",
-   "city": "İSTANBUL ANADOLU",
-   "category": "Haftasonu-A",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "14"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5773"
-  },
-  {
-   "id": "5774",
-   "name": "14 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "HAMZA İLHAN TENİS SPOR KULÜBÜ",
-   "city": "MUĞLA",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "14"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5774"
-  },
-  {
-   "id": "5771",
-   "name": "16 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "ALAÇATI TENİS SPOR KULÜBÜ",
-   "city": "İZMİR",
-   "category": "Haftasonu-A",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "16"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5771"
-  },
-  {
-   "id": "5772",
-   "name": "Atacan Terzi 16 Yaş Haftasonu Turnuvası",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "club": "ALİ GÜLER TENİS AKADEMİSİ",
-   "city": "BARTIN",
-   "category": "Haftasonu-A",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-17",
-   "ages": [
-    "16"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5772"
-  },
   {
    "id": "5789",
    "name": "TTF İSTİNYE T200 MASTERS TURNUVASI",
@@ -204,7 +41,7 @@
   },
   {
    "id": "5809",
-   "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK YENİ BAŞLAYANLAR / 18+ MASTERS TURNUVASI",
+   "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK T400 YENİ BAŞLAYANLAR / 18+ MASTERS TURNUVASI",
    "start": "2026-12-03",
    "end": "2026-12-09",
    "club": "TED TENİS ESKRİM DAĞCILIK",
@@ -250,6 +87,24 @@
    ],
    "cancelled": false,
    "url": "https://www.ikort.com.tr/turnuva-detay/5556"
+  },
+  {
+   "id": "5800",
+   "name": "8-9-10 Yaş Haftasonu Turnuvası",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "club": "SAKARYA STAR SPOR KULÜBÜ",
+   "city": "SAKARYA",
+   "category": "Haftasonu-A",
+   "surface": "Sert Zemin",
+   "deadline": "2026-11-24",
+   "ages": [
+    "8",
+    "9",
+    "10"
+   ],
+   "cancelled": false,
+   "url": "https://www.ikort.com.tr/turnuva-detay/5800"
   },
   {
    "id": "5811",
@@ -304,24 +159,6 @@
    ],
    "cancelled": false,
    "url": "https://www.ikort.com.tr/turnuva-detay/5801"
-  },
-  {
-   "id": "5800",
-   "name": "8-9-10 Yaş Haftasonu Turnuvası",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "club": "SAKARYA STAR SPOR KULÜBÜ",
-   "city": "SAKARYA",
-   "category": "Haftasonu-A",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-24",
-   "ages": [
-    "8",
-    "9",
-    "10"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5800"
   },
   {
    "id": "5799",
@@ -380,7 +217,7 @@
   {
    "id": "5803",
    "name": "12 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-12",
    "club": "GLOBAL SPOR KULÜBÜ",
    "city": "İSTANBUL AVRUPA",
@@ -396,7 +233,7 @@
   {
    "id": "5804",
    "name": "14 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-12",
    "club": "GREEN TENİS GOLF SPOR KULÜBÜ",
    "city": "SAMSUN",
@@ -412,7 +249,7 @@
   {
    "id": "5805",
    "name": "16 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-12",
    "club": "ADANA TENİS DAĞ VE SU SPORLARI KULÜBÜ",
    "city": "ADANA",
