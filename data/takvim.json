@@ -1,27 +1,11 @@
 {
- "updated": "2026-12-07T16:43+03:00",
+ "updated": "2026-12-08T17:36+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
   "https://www.itftennis.com/en/tournament-calendar/world-tennis-tour-juniors-calendar/"
  ],
  "tournaments": [
-  {
-   "id": "5789",
-   "name": "TTF İSTİNYE T200 MASTERS TURNUVASI",
-   "start": "2026-11-26",
-   "end": "2026-12-07",
-   "club": "TTF İSTİNYE KAMP MERKEZİ",
-   "city": "İSTANBUL AVRUPA",
-   "category": "T200",
-   "surface": "Toprak Zemin",
-   "deadline": "2026-11-21",
-   "ages": [
-    "M"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5789"
-  },
   {
    "id": "5809",
    "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK T400 YENİ BAŞLAYANLAR / 18+ MASTERS TURNUVASI",
