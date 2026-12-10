@@ -1,28 +1,11 @@
 {
- "updated": "2026-12-09T19:56+03:00",
+ "updated": "2026-12-10T21:28+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
   "https://www.itftennis.com/en/tournament-calendar/world-tennis-tour-juniors-calendar/"
  ],
  "tournaments": [
-  {
-   "id": "5809",
-   "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK T400 YENİ BAŞLAYANLAR / 18+ MASTERS TURNUVASI",
-   "start": "2026-12-03",
-   "end": "2026-12-09",
-   "club": "TED TENİS ESKRİM DAĞCILIK",
-   "city": "İSTANBUL AVRUPA",
-   "category": "T400",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-28",
-   "ages": [
-    "YB",
-    "M"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5809"
-  },
   {
    "id": "5556",
    "name": "ÇAYCUMA T300 MASTERS TURNUVASI",
