@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:46+03:00",
+ "updated": "2026-12-12T21:27+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
@@ -21,38 +21,6 @@
    ],
    "cancelled": false,
    "url": "https://www.ikort.com.tr/turnuva-detay/5556"
-  },
-  {
-   "id": "5803",
-   "name": "12 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-08",
-   "end": "2026-12-12",
-   "club": "GLOBAL SPOR KULÜBÜ",
-   "city": "İSTANBUL AVRUPA",
-   "category": "MTB",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-24",
-   "ages": [
-    "12"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5803"
-  },
-  {
-   "id": "5804",
-   "name": "14 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-08",
-   "end": "2026-12-12",
-   "club": "GREEN TENİS GOLF SPOR KULÜBÜ",
-   "city": "SAMSUN",
-   "category": "MTB",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-24",
-   "ages": [
-    "14"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5804"
   },
   {
    "id": "5805",
