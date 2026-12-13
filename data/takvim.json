@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:27+03:00",
+ "updated": "2026-12-13T20:56+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
@@ -21,22 +21,6 @@
    ],
    "cancelled": false,
    "url": "https://www.ikort.com.tr/turnuva-detay/5556"
-  },
-  {
-   "id": "5805",
-   "name": "16 Yaş Milli Takım Belirleme Turnuvası",
-   "start": "2026-12-08",
-   "end": "2026-12-12",
-   "club": "ADANA TENİS DAĞ VE SU SPORLARI KULÜBÜ",
-   "city": "ADANA",
-   "category": "MTB",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-24",
-   "ages": [
-    "16"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5805"
   },
   {
    "id": "5374",
