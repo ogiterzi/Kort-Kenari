@@ -1,27 +1,11 @@
 {
- "updated": "2026-12-13T20:56+03:00",
+ "updated": "2026-12-14T22:31+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
   "https://www.itftennis.com/en/tournament-calendar/world-tennis-tour-juniors-calendar/"
  ],
  "tournaments": [
-  {
-   "id": "5556",
-   "name": "ÇAYCUMA T300 MASTERS TURNUVASI",
-   "start": "2026-12-03",
-   "end": "2026-12-13",
-   "club": "ÇAYCUMA TENİS SPOR KULÜBÜ",
-   "city": "ZONGULDAK",
-   "category": "T300",
-   "surface": "Sert Zemin",
-   "deadline": "2026-11-28",
-   "ages": [
-    "M"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5556"
-  },
   {
    "id": "5374",
    "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK T400 MASTERS TENİS TURNUVASI",
