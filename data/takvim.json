@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:47+03:00",
+ "updated": "2026-12-19T12:22+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
@@ -63,7 +63,7 @@
    "city": "AYDIN",
    "category": "Haftasonu Masters",
    "surface": "Sert Zemin",
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-21",
    "ages": [
     "M"
    ],
