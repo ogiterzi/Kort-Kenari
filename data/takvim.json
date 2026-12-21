@@ -1,43 +1,11 @@
 {
- "updated": "2026-12-20T12:30+03:00",
+ "updated": "2026-12-21T13:47+03:00",
  "source": "https://www.ikort.com.tr/turnuvalar",
  "sources": [
   "https://www.ikort.com.tr/turnuvalar",
   "https://www.itftennis.com/en/tournament-calendar/world-tennis-tour-juniors-calendar/"
  ],
  "tournaments": [
-  {
-   "id": "5374",
-   "name": "4.ALLIANZ FİNANSAL DANIŞMANLIK T400 MASTERS TENİS TURNUVASI",
-   "start": "2026-12-10",
-   "end": "2026-12-20",
-   "club": "TED TENİS ESKRİM DAĞCILIK",
-   "city": "İSTANBUL AVRUPA",
-   "category": "T400",
-   "surface": "Sert Zemin",
-   "deadline": "2026-12-05",
-   "ages": [
-    "M"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5374"
-  },
-  {
-   "id": "5812",
-   "name": "DR MEHMET HİLMİ GÜLER T200 MASTERS TURNUVASI",
-   "start": "2026-12-10",
-   "end": "2026-12-20",
-   "club": "ORDU ARMY SPOR KULÜBÜ",
-   "city": "ORDU",
-   "category": "T200",
-   "surface": "Sert Zemin",
-   "deadline": "2026-12-05",
-   "ages": [
-    "M"
-   ],
-   "cancelled": false,
-   "url": "https://www.ikort.com.tr/turnuva-detay/5812"
-  },
   {
    "id": "5813",
    "name": "ATİK HAFTASONU A MASTERS TURNUVASI",
